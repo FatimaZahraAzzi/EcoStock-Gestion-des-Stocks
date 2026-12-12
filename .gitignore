@@ -1,0 +1,9 @@
+venv/
+node_modules/
+dev-dist/
+__pycache__/
+db.sqlite3
+*.bak
+.env
+logs/
+media/
